@@ -8,26 +8,6 @@ The code in this repository is based on the anonymous TokenShare prototype and h
 
 Authors: Hongzhan Tu, Zhizhou Wang, Yan Hu, Benyou Wang.
 
-## Citation
-
-If you use TokenMosaic or refer to the paper, please cite it as:
-
-**Plain text**
-
-Hongzhan Tu, Zhizhou Wang, Yan Hu, and Benyou Wang. 2026. *Shared Your Tokens! A Community Protocol for Composing Distributed Tokens for "Intelligent" Tasks.*
-
-**BibTeX**
-
-```bibtex
-@misc{tu2026tokenmosaic,
-  title        = {Shared Your Tokens! A Community Protocol for Composing Distributed Tokens for ``Intelligent'' Tasks},
-  author       = {Tu, Hongzhan and Wang, Zhizhou and Hu, Yan and Wang, Benyou},
-  year         = {2026},
-  note         = {Manuscript},
-  url          = {https://tokenmosaic.github.io/}
-}
-```
-
 ## Core Idea
 
 Large AI-assisted tasks are rarely solved by one prompt. They need planning, decomposition, execution, verification, revision, merging, and provenance tracking. TokenMosaic treats those steps as a protocol:
@@ -117,3 +97,23 @@ The project website is maintained separately in the GitHub Pages repository:
 ## License
 
 This repository preserves the license inherited from the prototype. See `LICENSE`.
+
+## Citation
+
+If you use TokenMosaic or refer to the paper, please cite it as:
+
+**Plain text**
+
+Hongzhan Tu, Zhizhou Wang, Yan Hu, and Benyou Wang. 2026. *Shared Your Tokens! A Community Protocol for Composing Distributed Tokens for "Intelligent" Tasks.*
+
+**BibTeX**
+
+```bibtex
+@misc{tu2026tokenmosaic,
+  title        = {Shared Your Tokens! A Community Protocol for Composing Distributed Tokens for ``Intelligent'' Tasks},
+  author       = {Tu, Hongzhan and Wang, Zhizhou and Hu, Yan and Wang, Benyou},
+  year         = {2026},
+  note         = {Manuscript},
+  url          = {https://tokenmosaic.github.io/}
+}
+```
