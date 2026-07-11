@@ -1,10 +1,32 @@
 # TokenMosaic
 
+[Website](https://tokenmosaic.github.io/) · [Mirror Site](https://freedomintelligence.github.io/TokenMosaic.github.io/) · [Code](https://github.com/FreedomIntelligence/TokenMosaic)
+
 TokenMosaic is a research prototype for **shared token economics**: a protocol that turns idle tokens, local compute, model calls, tool execution, and human effort into verifiable work for large public-good tasks.
 
 The code in this repository is based on the anonymous TokenShare prototype and has been renamed and packaged as `tokenmosaic`. The paper PDF is intentionally not included in this repository.
 
 Authors: Hongzhan Tu, Zhizhou Wang, Yan Hu, Benyou Wang.
+
+## Citation
+
+If you use TokenMosaic or refer to the paper, please cite it as:
+
+**Plain text**
+
+Hongzhan Tu, Zhizhou Wang, Yan Hu, and Benyou Wang. 2026. *Shared Your Tokens! A Community Protocol for Composing Distributed Tokens for "Intelligent" Tasks.*
+
+**BibTeX**
+
+```bibtex
+@misc{tu2026tokenmosaic,
+  title        = {Shared Your Tokens! A Community Protocol for Composing Distributed Tokens for ``Intelligent'' Tasks},
+  author       = {Tu, Hongzhan and Wang, Zhizhou and Hu, Yan and Wang, Benyou},
+  year         = {2026},
+  note         = {Manuscript},
+  url          = {https://tokenmosaic.github.io/}
+}
+```
 
 ## Core Idea
 
@@ -89,7 +111,8 @@ The paper emphasizes five design desiderata:
 
 The project website is maintained separately in the GitHub Pages repository:
 
-- https://freedomintelligence.github.io/TokenMosaic.github.io/
+- Primary target: https://tokenmosaic.github.io/
+- Current mirror: https://freedomintelligence.github.io/TokenMosaic.github.io/
 
 ## License
 
